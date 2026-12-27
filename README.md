@@ -82,7 +82,7 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
   <img src="https://img.shields.io/badge/Chat_Automation-0E7490?style=for-the-badge" alt="Chat Automation" />
   <img src="https://img.shields.io/badge/Email_Automation-D97706?style=for-the-badge" alt="Email Automation" />
   <img src="https://img.shields.io/badge/Fish_Audio-00A9E0?style=for-the-badge" alt="Fish Audio" />
-  <img src="https://img.shields.io/badge/Kokoro-EC4899?style=for-the-badge" alt="Kokoro" />
+  <img src="https://img.shields.io/badge/Kokoro-EC4899?style=for-the-badge" alt="Kokoro" /> <img src="https://img.shields.io/badge/Loop_Engineering-6D28D9?style=for-the-badge" alt="Loop Engineering" /> <img src="https://img.shields.io/badge/Design_Engineering-DB2777?style=for-the-badge" alt="Design Engineering" />
 
 
 </p>
