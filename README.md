@@ -97,6 +97,7 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
     <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/">Open live demo →</a> &nbsp;|&nbsp; <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay">Source code →</a>
   </td></tr>
 </table>
+
 ## GitHub activity
 
 <p align="center">
