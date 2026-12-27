@@ -79,15 +79,15 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
 **AI**
 
 <p>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Chat_Automation-0E7490?style=for-the-badge" alt="Chat Automation" />
+  <img src="https://img.shields.io/badge/Email_Automation-D97706?style=for-the-badge" alt="Email Automation" />
   <img src="https://img.shields.io/badge/Fish_Audio-00A9E0?style=for-the-badge" alt="Fish Audio" />
   <img src="https://img.shields.io/badge/Kokoro-EC4899?style=for-the-badge" alt="Kokoro" />
-  <img src="https://img.shields.io/badge/AI_UGC-F59E0B?style=for-the-badge" alt="AI UGC" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-10B981?style=for-the-badge" alt="Prompt Engineering" />
+
+
 </p>
 
-## Featured project
+## Featured projects
 
 <table>
   <tr><td>
@@ -96,7 +96,7 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
     <p>React · TypeScript · FastAPI · GitHub Pages</p>
     <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/">Open live demo →</a> &nbsp;|&nbsp; <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay">Source code →</a>
   </td></tr>
-</table>
+<tr><td> <h3><a href="https://github.com/Ravi6277/Desktop-AI-companion-Aria">Desktop AI companion — Aria</a></h3> <p align="center"><a href="https://github.com/Ravi6277/Desktop-AI-companion-Aria"><img src="https://raw.githubusercontent.com/Ravi6277/Desktop-AI-companion-Aria/main/docs/media/desktop-overlay.jpg" width="100%" alt="Aria desktop overlay" /></a></p> <p>A free-first desktop AI companion with voice conversation, a transparent desktop overlay, dances, and PC control.</p> <p><strong>ADD YOUR OWN VRM</strong> — bring your own VRM model to make Aria yours.</p> <p><a href="https://github.com/Ravi6277/Desktop-AI-companion-Aria">Source code →</a></p> </td></tr> </table>
 
 ## GitHub activity
 
