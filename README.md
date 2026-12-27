@@ -1,16 +1,18 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Ravi Ranjan — developer profile" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:071A33,50:0B6E63,100:B8860B&text=Ravi%20Ranjan&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=Building%20web%20apps%2C%20AI%20automation%20and%20desktop%20companions&descSize=20&descAlignY=58" width="100%" alt="Ravi Ranjan — building web apps, AI automation and desktop companions" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ravi6277?tab=repositories"><img src="https://img.shields.io/badge/Explore_Repositories-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
-  <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay"><img src="https://img.shields.io/badge/Featured_Project-Sahaay-0284c7?style=for-the-badge&logo=github&logoColor=white" alt="Featured project" /></a>
-  <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/"><img src="https://img.shields.io/badge/Live_Demo-Open_Sahaay-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=0F766E&center=true&vCenter=true&width=720&height=48&lines=Web+Developer;UI%2FUX+%2B+Frontend;AI+Automation+Builder;Desktop+AI+Companion+Creator;Video+Editor+%26+Designer" alt="Web Developer, UI/UX + Frontend, AI Automation Builder, Desktop AI Companion Creator, Video Editor and Designer" /><br /><a href="https://github.com/Ravi6277?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/Ravi6277/Desktop-AI-companion-Aria"><img src="https://img.shields.io/badge/Featured-Aria-B8860B?style=for-the-badge&logo=github&logoColor=white" alt="Featured Aria" /></a> <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay"><img src="https://img.shields.io/badge/Featured-SAHAAY-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="Featured SAHAAY" /></a>
+  <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/"><img src="https://img.shields.io/badge/Live_Demo-SAHAAY-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo SAHAAY" /></a> <a href="https://www.linkedin.com/in/ravi-ranjan-6277r"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=70&section=footer&color=0:071A33,50:0B6E63,100:B8860B" width="100%" alt="" /></p>
 
 ## About me
 
-I'm Ravi Ranjan, a developer interested in building web applications and exploring how software can improve healthcare coordination. I enjoy working across frontend interfaces, Python APIs, and data workflows.
+I'm Ravi Ranjan, a developer building web apps, AI automation, and desktop companions — from polished frontends and UI/UX to Python APIs, data workflows, and healthcare coordination tools like SAHAAY.
 
 - Building and refining **SAHAAY**, a healthcare coordination prototype for the SIH project.
 - Exploring **React, TypeScript, FastAPI, and data engineering**.
