@@ -18,14 +18,73 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
 
 ## Technologies
 
+**Languages**
+
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+</p>
+
+**Frontend & Desktop**
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=black" alt="Tauri" />
+  <img src="https://img.shields.io/badge/WebView2-0078D4?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="WebView2" />
+  <img src="https://img.shields.io/badge/UI%2FUX-FF61F6?style=for-the-badge" alt="UI/UX" />
+</p>
+
+**Backend, Database & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+</p>
+
+**Creative & Design**
+
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroomclassic&logoColor=white" alt="Adobe Lightroom" />
+  <img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="Adobe After Effects" />
+  <img src="https://img.shields.io/badge/Video_Editing-E11D48?style=for-the-badge" alt="Video Editing" />
+  <img src="https://img.shields.io/badge/Graphic_Design-7C3AED?style=for-the-badge" alt="Graphic Design" />
+</p>
+
+**Game & 3D**
+
+<p>
+  <img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
+  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/three--vrm_%2F_VRM-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three-vrm / VRM" />
+  <img src="https://img.shields.io/badge/Epic_Games-313131?style=for-the-badge&logo=epicgames&logoColor=white" alt="Epic Games" />
+  <img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" />
+</p>
+
+**AI**
+
+<p>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white" alt="Groq" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Fish_Audio-00A9E0?style=for-the-badge" alt="Fish Audio" />
+  <img src="https://img.shields.io/badge/Kokoro-EC4899?style=for-the-badge" alt="Kokoro" />
+  <img src="https://img.shields.io/badge/AI_UGC-F59E0B?style=for-the-badge" alt="AI UGC" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-10B981?style=for-the-badge" alt="Prompt Engineering" />
 </p>
 
 ## Featured project
@@ -35,10 +94,9 @@ I'm Ravi Ranjan, a developer interested in building web applications and explori
     <h3><a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay">SAHAAY</a></h3>
     <p>A healthcare coordination prototype with role-based experiences for patients, doctors, health workers, and facilities.</p>
     <p>React · TypeScript · FastAPI · GitHub Pages</p>
-    <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/">Open live demo →</a> &nbsp; | &nbsp; <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay">Source code →</a>
+    <a href="https://ravi6277.github.io/SIH_2026_project_Sahaay/">Open live demo →</a> &nbsp;|&nbsp; <a href="https://github.com/Ravi6277/SIH_2026_project_Sahaay">Source code →</a>
   </td></tr>
 </table>
-
 ## GitHub activity
 
 <p align="center">
